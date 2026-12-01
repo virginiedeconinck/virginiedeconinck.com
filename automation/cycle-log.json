@@ -4,7 +4,7 @@
   "cadence": "1er de chaque mois (1 article par mois depuis le 27/11/2026 ; 2 par mois du 20/10 au 27/11/2026)",
   "lastCycleMonth": "2026-10",
   "lastCycleStatus": "Edition du 15/11 PUBLIEE le 16/11 a 10h35 (commit fcb91ea, deploiement Netlify ready). La tache de 8h s'etait arretee sur un conflit de journal (LOOP-STATE.md) ; resolu en gardant les deux sections.",
-  "nextPlanned": "2026-12-01",
+  "nextPlanned": "2027-01-01",
   "history": [
     {
       "date": "2026-06-28",
@@ -172,7 +172,7 @@
     "valideLe": "2026-11-27",
     "valideMots": "Faisons l'article sur les cheveux, oui.",
     "consigne": "Virginie, 27/11 : « tu fais tout le truc à propos de ça » : rédaction lancée le 27/11 par Pilote site, aperçu à lui montrer avant le 01/12.",
-    "statut": "PRET_GO_PUBLICATION",
+    "statut": "PUBLIE",
     "preparation": {
       "date": "2026-11-27",
       "branche": "cycle-2026-12-01",
@@ -190,7 +190,9 @@
       "commitVu": "1a552cf295f50c9a737881b9c5ecfeae05908f41",
       "fichier": "blog/cheveux-fins-menopause.html",
       "datePublication": "2026-12-01",
-      "versionVue": "aperçu PDF apercu-cheveux-fins-menopause.pdf envoyé le 27/11 + photo 096D53A3 vue et validée"
+      "versionVue": "aperçu PDF apercu-cheveux-fins-menopause.pdf envoyé le 27/11 + photo 096D53A3 vue et validée",
+      "publieLe": "2026-12-01",
+      "note": "Routine de 7h33 bloquée (fusion et push refusés en session planifiée sans humain) ; publié à la main dans la session Pilote site internet, version 1a552cf inchangée."
     }
   },
   "sujetReservePourOctobre": {
@@ -203,7 +205,7 @@
     "commandeDeRestauration": "git show fe62e32:blog/peau-os-collagene-menopause.html > blog/peau-os-collagene-menopause.html   (verifie le 01/09 a 20h35 : l'extraction rend bien les 37330 octets, titre « Peau et os : le collagene que vous perdez des deux cotes »). Ne PAS utiliser git revert, il entrerait en conflit avec le lot melasma, meme piege qu'avec l'estrobolome le 01/08."
   },
   "domaine": "RENOUVELLEMENT CONFIRME PAR VIRGINIE le 01/09/2026, valide avec OVH. NE PLUS JAMAIS le signaler comme un point ouvert, y compris si le moteur de surveillance le fait remonter en « a optimiser » : c'est traite.",
-  "lastEdition": "2026-11-15",
+  "lastEdition": "2026-12-01",
   "historiqueSujets": [
     {
       "mois": "2026-10",
