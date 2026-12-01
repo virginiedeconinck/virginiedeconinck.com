@@ -4,7 +4,7 @@
   "cadence": "1er de chaque mois (1 article par mois depuis le 27/11/2026 ; 2 par mois du 20/10 au 27/11/2026)",
   "lastCycleMonth": "2026-10",
   "lastCycleStatus": "Edition du 15/11 PUBLIEE le 16/11 a 10h35 (commit fcb91ea, deploiement Netlify ready). La tache de 8h s'etait arretee sur un conflit de journal (LOOP-STATE.md) ; resolu en gardant les deux sections.",
-  "nextPlanned": "2027-01-01",
+  "nextPlanned": "2027-01-02",
   "history": [
     {
       "date": "2026-06-28",
