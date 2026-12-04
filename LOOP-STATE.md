@@ -1131,3 +1131,23 @@ Branche `cycle-2026-12-01`, fichier `blog/cheveux-fins-menopause.html`, raccord�
 
 ## 01/12/2026 : article cheveux PUBLIÉ
 La routine de 7 h 33 avait tout contrôlé mais la fusion et le push lui ont été refusés (approbation humaine). Fusion et push faits dans la session « Pilote site internet » sur le GO du 27/11 (« publue », version 1a552cf), Virginie présente.
+
+## Passage du mercredi 02/12/2026 (06h16 UTC) : filet normal
+- Run planifié 46771615943 (01/12 23h38 UTC) success, log relu : 0 erreur, 4 « à optimiser » : title 64 car. de l'article cheveux (NOUVEAU, publié hier, même cas que douleurs : sans impression, rien à mesurer, laissé tel quel) ; title 64 car. de douleurs (connu) ; NICE NG12 en 403 (bruit connu) ; **/blog 932 Ko (> 900 Ko, NOUVEAU)**. Certificat 68 jours, domaine 296 jours. Tunnel 42 pages, 33 liens de paiement, 21 fichiers techniques sur 6 sites : aucun servi. 0 Issue. Accueil chargé à 06h16 UTC : 200 (61 Ko), title, H1 « Virginie Deconinck », `index, follow`.
+- **/blog 932 Ko mesuré** : les 8 vignettes sont servies en `w=1200` (913 Ko au total), toutes en `loading="lazy"`, donc une lectrice ne les charge pas toutes d'un coup. En `w=600` le total tombe à 427 Ko. Le seuil est franchi mécaniquement par la 8e carte, il le sera davantage chaque mois. Piste non préparée (à trancher avec la largeur réelle d'affichage des cartes) : `w=600` ou `srcset` sur les vignettes du blog. Pas une alerte.
+- `cycleEnCours` vide, `lastEdition` 01/12, `nextPlanned` 02/01/2027 (décision de Virginie du 01/12, lendemain du réveillon) : pas de rattrapage. Dernier déploiement `55d2595` `ready`. Section non commitée (commit refusé en session planifiée).
+
+## Passage du jeudi 03/12/2026 (06h16 UTC) : filet normal
+- Run planifié 47037616881 (03/12 04h45 UTC) success, rapport lu dans le log : 0 erreur, 5 « à optimiser » : titles 64 car. de cheveux et douleurs (connus), NICE NG12 en 403 (bruit connu), /blog 936 Ko (connu, piste vignettes `w=600` du 02/12 toujours non tranchée), **DOI 10.3390/jcm12031115 en 502 sur l'article cheveux (NOUVEAU)** : il répond 200 via doi.org (MDPI) et Crossref le connaît le 03/12 à 06h16 UTC, bruit passager. Certificat 67 jours, domaine 295 jours. Tunnel 42 pages, 33 liens de paiement, 21 fichiers techniques sur 6 sites : aucun servi. 0 Issue. Accueil chargé à 06h16 UTC : 200 (61 Ko), title, H1 « Virginie Deconinck », `index, follow`.
+- Aucun run le 02/12 : 01/12 23h38 puis 03/12 04h45 UTC (29 h d'écart, cron GitHub décalé). Dernier run à moins de 2 h au moment du contrôle, donc pas d'anomalie ; à surveiller si l'écart se répète.
+- `cycleEnCours` vide, `lastEdition` 01/12, `nextPlanned` 02/01/2027 : pas de rattrapage. Section non commitée (session planifiée).
+
+## Passage du vendredi 04/12/2026 (06h16 UTC) : filet normal
+- Run planifié 47276667796 (04/12 05h49 UTC) success, rapport lu dans le log, 0 `##[error]` : 0 erreur, 4 « à optimiser » tous connus (titles 64 car. de cheveux et douleurs, NICE NG12 en 403, /blog 932 Ko). Les deux DOI en 502 des 01/12 et 03/12 ne ressortent plus : bruit passager confirmé. Certificat 65 jours (08/02/2027), domaine 294 jours. Tunnel 42 pages, 33 liens de paiement, 21 fichiers techniques sur 6 sites : aucun servi. 0 Issue. Accueil chargé à 06h16 UTC : 200 (61 Ko), title, H1 « Virginie Deconinck », `index, follow`. Run quotidien revenu à l'heure (03/12 04h45 puis 04/12 05h49 UTC).
+- `cycleEnCours` vide, `lastEdition` 01/12, `nextPlanned` 02/01/2027 : pas de rattrapage. Section non commitée (session planifiée).
+
+## 04/12/2026 : bascule Podia vers Stripe le 14/12 (confirmée par Virginie dans « Pilote site internet »)
+- Site public : 44 fichiers lus, Podia n'apparaît que dans les `sameAs` JSON-LD de `index.html` et `a-propos.html` (4 lignes). Aucun bouton d'achat du site ne pointe vers Podia : ils vont vers le-systeme-dck et page197 (étape 6 du plan de migration, pas ce dépôt).
+- Retrait prêt sur la branche locale `podia-bascule-14-12` (commit 5aa1ee3, JSON-LD revalidé). **Le 14/12 : fusionner dans main et pousser, Virginie présente.**
+- Le même jour : ajouter `podia\.com` aux `faits_interdits` de `automation/tunnel.json`. Le contrôle quotidien signalera alors tout lien Podia oublié sur les pages de vente. Pas avant : elles portent encore les boutons Podia légitimes.
+- Si l'adresse définitive du nouvel espace existe à cette date, l'ajouter aux `sameAs` à la place.
