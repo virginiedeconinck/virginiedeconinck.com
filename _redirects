@@ -99,8 +99,7 @@ http://virginiedck.netlify.app/*   https://virginiedeconinck.com/:splat  301!
 # Export Search Console « Introuvable (404) » de Virginie, 20/10/2026 : ancienne page d'accueil WordPress.
 /home/ / 301
 /home / 301
-/* /404.html 404
-
+# (Doit rester AVANT la regle finale /* 404, sinon elle n'est jamais lue : erreur du 04/12.)
 # Adresse facile a retenir de l'espace clientes (Virginie, 04/12/2026 : « je valide l'adresse »,
 # a condition de n'avoir aucun impact sur le site public et son referencement).
 # 302 et non 301 : la destination changera si l'espace passe un jour sur un autre domaine, et un
@@ -108,3 +107,5 @@ http://virginiedck.netlify.app/*   https://virginiedeconinck.com/:splat  301!
 # rien n'entre dans l'index de Google.
 /espace    https://espace-rcf.virginiedeconinck.workers.dev/  302!
 /espace/   https://espace-rcf.virginiedeconinck.workers.dev/  302!
+
+/* /404.html 404
