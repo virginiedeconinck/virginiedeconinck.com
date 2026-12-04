@@ -100,3 +100,11 @@ http://virginiedck.netlify.app/*   https://virginiedeconinck.com/:splat  301!
 /home/ / 301
 /home / 301
 /* /404.html 404
+
+# Adresse facile a retenir de l'espace clientes (Virginie, 04/12/2026 : « je valide l'adresse »,
+# a condition de n'avoir aucun impact sur le site public et son referencement).
+# 302 et non 301 : la destination changera si l'espace passe un jour sur un autre domaine, et un
+# navigateur ne garde pas une 302 en memoire. Page non liee, absente du sitemap, et l'espace est en noindex :
+# rien n'entre dans l'index de Google.
+/espace    https://espace-rcf.virginiedeconinck.workers.dev/  302!
+/espace/   https://espace-rcf.virginiedeconinck.workers.dev/  302!
