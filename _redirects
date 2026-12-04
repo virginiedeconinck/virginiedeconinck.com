@@ -107,5 +107,7 @@ http://virginiedck.netlify.app/*   https://virginiedeconinck.com/:splat  301!
 # rien n'entre dans l'index de Google.
 /espace    https://espace-rcf.virginiedeconinck.workers.dev/  302!
 /espace/   https://espace-rcf.virginiedeconinck.workers.dev/  302!
+# Liens courts des cadeaux WhatsApp (04/12/2026) : virginiedeconinck.com/c/XXXX ouvre la page « Entrer » de l'espace.
+/c/:t      https://espace-rcf.virginiedeconinck.workers.dev/auth?t=:t  302!
 
 /* /404.html 404
